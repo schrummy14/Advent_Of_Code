@@ -1,8 +1,5 @@
 
 #include "../../helpers/extras.hh"
-#include <unordered_map>
-#include <algorithm>
-#include <cassert>
 
 std::unordered_map<std::string, int> getCounts(const char* filename)
 {
