@@ -9,6 +9,7 @@
 #include <algorithm>
 #include <cassert>
 #include <string_view>
+#include <set>
 
 const int DIRS[4][2] = {
     {-1, 0},
