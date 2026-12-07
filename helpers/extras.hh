@@ -10,6 +10,8 @@
 #include <cassert>
 #include <string_view>
 #include <set>
+#include <unordered_set>
+#include <filesystem>
 
 const int DIRS[4][2] = {
     {-1, 0},

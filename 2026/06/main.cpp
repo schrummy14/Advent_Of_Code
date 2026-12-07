@@ -1,6 +1,5 @@
 
 #include "../../helpers/extras.hh"
-#include <bits/stdc++.h>
 
 std::unordered_map<int, std::unordered_set<int>> buildAdj(const char* filename)
 {
@@ -81,7 +80,7 @@ Point transform(Point p, int rotations, bool flip)
         p = {-p.y, p.x};  // rotate 90 degrees
     }
     return p;
-};
+}
 
 void doPart2(const char* filename)
 {
@@ -197,7 +196,7 @@ void doPart2(const char* filename)
 
 int main(int narg, char* args[])
 {
-    std::string filename = "/home/mschramm/Programs/AdventOfCode/2026/06/input.dat";
+    std::string filename = (std::filesystem::path(__FILE__).parent_path() / "input.dat").string();
     if (narg > 1) filename = std::string(args[1]);
     doPart1(filename.c_str());
     doPart2(filename.c_str());
